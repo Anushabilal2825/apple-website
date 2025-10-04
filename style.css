@@ -1,0 +1,448 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body {
+     background-color: white;
+}
+.navbar{
+    position:static;
+    background-color: rgb(50, 56, 56);
+    padding: -0.5vh;
+   height: 65px;
+
+}
+.navbar i{
+    width: 10px;
+    height: 20px;
+    margin-left:30px ;
+    margin-top: 0px;
+    color: white;
+    position: relative;
+    top: 10px;
+    left: 10px;
+}
+.i{
+    position: relative;
+    top: 0px;
+    height: 30px;
+    width: 20;
+    margin-top:10px ;
+   color: aliceblue;
+}
+.nav-links{
+    position: static;
+    display: flex;
+    justify-content:space-evenly;
+    text-decoration: none;
+    margin-left: 60px;
+    margin-bottom: 12px;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 50;
+    font-style: normal;
+}
+.nav-links a{
+    position: relative;
+    bottom: 10px;
+    text-decoration:none;
+    color: white;
+    font-size: 10px;
+    text-align:center;
+    margin-bottom: 10px;
+}
+.nav-links li{
+    display: inline-block;
+    text-decoration: none;
+}
+.container ul li{
+     list-style-type: none;
+    
+}
+
+
+
+.search-container {
+    display: flex;
+    /* align-items: center; */
+    background-color: #575757;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-bottom: 30%;
+    width: 250px;
+}
+
+.search-container input {
+    border: none;
+    padding: 8px 15px;
+    background-color: transparent;
+    color: white;
+    font-size: 16px;
+    outline: none;
+}
+
+.search-container button {
+    border: none;
+    background-color: #575757;
+    color: white;
+    cursor: pointer;
+    padding: 8px 15px;
+    transition: background-color 0.3s;
+}
+
+.hero{
+    background: url(images/hero_iphone_family_a__c7v3mvx3jv42_large.jpg) no-repeat center/ cover ;
+    height: 90vh;
+    text-align: center;
+    color:white;
+    position: relative;
+    padding-top: 1px;
+    
+}
+.hero-content{
+    font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  
+}
+.btn1{
+    background-color:rgb(47, 118, 233);
+    text-decoration: none;
+    border: 1;
+    border-radius: 20px;
+    color: white;
+    padding: 10px;
+    margin-right: 10px;
+    font-size: 15px;
+}
+.btn2{
+    background-color:none;
+    text-decoration: none;
+    border: rgb(47, 118, 233) 1px solid;
+    border-radius: 40px;
+    color: rgb(47, 118, 233);
+    padding: 9px;
+    font-size: 15px;
+}
+hr{
+    color: white;
+    padding: 5px;
+    text-decoration: none;
+}
+.sec2{
+    background: url(https://www.forbes.com.au/wp-content/uploads/2025/09/image_45cc71.png?w=1024) no-repeat center/cover;
+    height: 100vh;
+    text-align: center;
+    color:rgb(18, 16, 16);
+    position: relative;
+    padding-top: 20px;
+}
+.content2{
+     font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  
+}
+hr{
+    color: white;
+    padding: 5px;
+}
+.sec3{
+    background: url(https://www.apple.com/v/iphone-17/b/images/overview/welcome/hero_startframe__fslo8k8lane6_xlarge.jpg) no-repeat center/cover;
+    height: 160vh;
+    text-align: center;
+    color:rgb(18, 16, 16);
+    position: relative;
+    padding-top: 20px;
+}
+.content3{
+ font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  padding-bottom: 10px;
+}
+.container{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+.sec4{
+    height: 85vh;
+    background-color: #F5F5F0;
+    text-align: center;
+    width: 200vh;
+    margin: 40px;
+    padding: 25px;
+    margin: 20px;
+}
+.box1{
+    font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  padding-bottom: 10px;
+}
+.watch{
+    height: 50vh;
+    width: 85vh;
+}
+.logoimg{
+    height: 7vh;
+    width: 7vh;
+}
+.sec5{
+  height: 85vh;
+    background-color: #F5F5F0;   
+    text-align:center;
+   margin: 60px;
+   padding: 25px;
+    width: 200vh;
+    margin: 20px;
+    
+}
+
+.box2{
+    font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  padding-bottom: 10px;
+}
+.air{
+     height: 60vh;
+    width: 90vh;
+    text-align: center;
+}
+.container2{
+     display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+.sec6{
+    height: 85vh;
+   background: #acb6e5;  /* fallback for old browsers */
+background: -webkit-linear-gradient(to right, #86fde8, #acb6e5);  /* Chrome 10-25, Safari 5.1-6 */
+background: linear-gradient(to right, #dfefef, #dbefef); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+  
+    text-align:center;
+   margin: 60px;
+   padding: 25px;
+    width: 200vh;
+    margin: 20px;
+}
+.box3{
+    font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  padding-bottom: 10px;
+}
+.Mac{
+     height: 50vh;
+    width: 80vh;
+    text-align: center;
+}
+.sec7{
+    height: 85vh;
+    background: #83a4d4;  /* fallback for old browsers */
+background: -webkit-linear-gradient(to right, #b6fbff, #83a4d4);  /* Chrome 10-25, Safari 5.1-6 */
+background: linear-gradient(to right,#bbe5e7, #a1d9dc ); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+    text-align:center;
+   margin: 60px;
+   padding: 25px;
+    width: 200vh;
+    margin: 20px;
+}
+.box4{
+    font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  padding-bottom: 10px;
+}
+.ipad{
+     height: 50vh;
+    width: 80vh;
+    text-align: center;
+}
+
+
+.box5{
+    font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  padding-bottom: 2px;
+  margin-left: 150px;
+}
+.ipad1{
+     /* height: 80vh;
+    width: 160vh; */
+    text-align: center;
+    background-size: cover;
+}
+
+.hero11{
+    background: url(images/22\,jpg.jpg) no-repeat center/ cover ;
+    height: 90vh;
+    text-align: center;
+    color:white;
+    position: relative;
+    padding-top: 1px;
+    
+}
+.hero-content22{
+    font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  
+}
+.btn11{
+    background-color:rgb(255, 255, 255);
+    text-decoration: none;
+    border: 1;
+    border-radius: 20px;
+    color: rgb(0, 0, 0);
+    padding: 10px;
+    /* margin-right: 10px; */
+    font-size: 15px;
+ 
+  position: absolute;
+  bottom: 40px;
+  left: 30px;
+    margin-top: 20px;
+}
+.hh3{
+position: absolute;
+  bottom: 50px;
+  left: 140px;
+    margin-top: 20px;
+    font-weight: bolder;
+    color: rgb(0, 0, 0);
+}
+/* .wow{
+    height: 30px;
+    width: auto;
+    background-color:#575757 ;
+    
+    padding-top: 5px;
+}
+
+.e2{
+    justify-self: center; */
+/* }
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f7; /* Light gray background */
+
+
+footer {
+    background-color: #f5f5f7;
+    padding: 20px 0;
+    border-top: 1px solid #ddd;
+    color: #424245; 
+    font-size: 12px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-around;
+    max-width: 980px; 
+    margin: 0 auto;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #ddd;
+}
+
+.footer-column {
+    flex: 1;
+    margin: 0 10px;
+}
+
+.footer-column h3 {
+    font-size: 12px;
+    font-weight: 600; 
+    margin-bottom: 8px;
+    color: #1d1d1f; 
+}
+
+.footer-column ul {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 15px; 
+}
+
+.footer-column ul li {
+    margin-bottom: 5px;
+}
+
+.footer-column ul li a {
+    text-decoration: none;
+    color: #424245;
+}
+
+.footer-column ul li a:hover {
+    text-decoration: underline;
+}
+
+.footer-bottom {
+    max-width: 980px;
+    margin: 15px auto 0 auto;
+    padding: 0 10px;
+}
+
+.footer-bottom p {
+    margin-bottom: 10px;
+}
+
+.footer-bottom a {
+    color: #007bff; 
+    text-decoration: none;
+}
+
+.footer-bottom a:hover {
+    text-decoration: underline;
+}
+
+.legal-links {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.legal-links ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    gap: 15px; 
+}
+
+.legal-links ul li a {
+    color: #424245;
+    text-decoration: none;
+}
+
+.legal-links ul li a:hover {
+    text-decoration: underline;
+}
+
+    .footer-column {
+        width: 45%; 
+        margin-bottom: 20px;
+    }
+
+    .legal-links {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .legal-links ul {
+        flex-direction: column;
+        gap: 5px;
+        margin-top: 10px;
+    }
+
